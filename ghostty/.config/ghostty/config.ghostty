@@ -36,6 +36,8 @@ keybind = focus/ctrl+shift+l=ignore
 keybind = focus/ctrl+shift+j=ignore
 keybind = focus/ctrl+shift+k=ignore
 
+keybind = focus/ctrl+a=text:\x01
+
 keybind = focus/ctrl+f=toggle_split_zoom
 keybind = chain=deactivate_key_table
 

@@ -35,6 +35,10 @@ keybind = focus/unconsumed:ctrl+shift+j=end_key_sequence
 keybind = focus/unconsumed:ctrl+shift+k=end_key_sequence
 keybind = focus/unconsumed:ctrl+shift+l=end_key_sequence
 
+keybind = focus/unconsumed:ctrl+n=end_key_sequence
+keybind = focus/unconsumed:ctrl+a>n=end_key_sequence
+keybind = focus/unconsumed:ctrl+a>p=end_key_sequence
+
 keybind = focus/unconsumed:ctrl+a=end_key_sequence
 
 keybind = focus/ctrl+f=toggle_split_zoom

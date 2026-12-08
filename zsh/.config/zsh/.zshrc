@@ -93,4 +93,6 @@ eval "$(fnm env --log-level quiet --use-on-cd --shell zsh 2> /dev/null)"
 
 # Load completions
 autoload -Uz compinit && compinit
+# Replay compdef calls queued by zinit snippets (kubectl, git, aws, ...)
+zinit cdreplay -q
 

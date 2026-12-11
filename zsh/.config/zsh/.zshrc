@@ -46,6 +46,9 @@ function zvm_after_init() {
 zinit snippet OMZP::git
 zinit snippet OMZP::archlinux
 zinit snippet OMZP::aws
+zinit snippet OMZP::docker
+zinit snippet OMZP::docker-compose
+zinit snippet OMZP::helm
 zinit snippet OMZP::kubectl
 zinit snippet OMZP::kubectx
 zinit snippet OMZP::terraform
